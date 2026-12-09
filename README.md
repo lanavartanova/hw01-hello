@@ -1,6 +1,6 @@
 # hw01-hello
 
-macbook@Macbooks-MacBook-Pro hw01-hello % node hello.js 
+node hello.js 
 Hello!
 My name is Lana
 By the end of the year i want to learn more about Front-end Development!
